@@ -6,7 +6,23 @@ the skin weights in a rendered sheet.
 
 **Free for noncommercial use. Commercial use needs a licence: javi@intrane.fr** ([intrane.fr](https://intrane.fr))
 
-There is no release yet.
+More on [Machin Technologies](https://machin-technologies.intrane.fr).
+
+## Install (Linux x86_64)
+
+    B=https://github.com/javimosch/ossature/releases/latest/download
+    curl -fsSLO $B/ossature-linux-x86_64 -O $B/ossature-linux-x86_64.sha256
+    sha256sum -c ossature-linux-x86_64.sha256
+    install -Dm755 ossature-linux-x86_64 ~/.local/bin/ossature
+
+## Use
+
+    ossature guide                              # everything an agent needs
+    ossature inspect hero.glb                   # what is this character, what is wrong with it
+    ossature rig hero.glb -o hero.rigged.glb    # upright, facing +Z, arms out
+    ossature flex hero.rigged.glb               # stress poses: then look at the sheet
+
+Early version: humanoid bodies only; no fingers, face, skirt or hair bones.
 
 ## Licence
 
